@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kugti Wildlife</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #10251d;
+  color: white;
+  text-align: center;
+}
+header {
+  padding: 65px 15px;
+  background: linear-gradient(#0008,#0009),
+  url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200');
+  background-size: cover;
+  background-position: center;
+}
+h1 {font-size: 42px;}
+section {padding: 35px 18px;}
+h2 {color: #b8e6a1;}
+.card {
+  background: #1d3b2d;
+  padding: 20px;
+  margin: 15px auto;
+  max-width: 600px;
+  border-radius: 12px;
+}
+footer {
+  background: #091710;
+  padding: 25px;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>🦚 KUGTI WILDLIFE</h1>
+<p>Explore the Wild Beauty of Himalayas</p>
+<p>Kugti • Bharmour • Himachal Pradesh</p>
+</header>
+<section>
+<h2>Welcome to Kugti Wildlife</h2>
+<p>Discover the amazing wildlife, beautiful mountains,
+forests and natural beauty of the Himalayas.</p>
+</section>
+<section>
+<h2>Our Wildlife</h2>
+<div class="card">🦚 Himalayan Monal</div>
+<div class="card">🐐 Himalayan Ibex</div>
+<div class="card">🐻 Himalayan Bear</div>
+<div class="card">🏔️ Himalayan Mountains</div>
+</section>
+<section>
+<h2>Our Mission</h2>
+<p>To capture wildlife, protect nature and share
+the hidden beauty of Kugti with the world.</p>
+</section>
+<footer>
+<p>© 2026 Kugti Wildlife</p>
+<p>Jai Dev 🦚 | Himachal Pradesh</p>
+</footer>
+</body>
+</html>
